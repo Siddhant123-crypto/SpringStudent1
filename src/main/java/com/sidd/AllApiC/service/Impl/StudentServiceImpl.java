@@ -43,7 +43,7 @@ public class StudentServiceImpl implements StudentService {
         try {
             List<Student> list = repo.getActiveStudent();
             if(list.isEmpty()){
-                throw new RuntimeException("data not found");
+                throw new RuntimeException("Students not found");
             }
             return list;
         } catch (Exception e) {
